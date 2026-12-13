@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pastry • Confeitaria &amp; Café | CLSW 301, Sudoeste — Brasília</title>
+  <meta name="description" content="Pastry • Confeitaria &amp; Café por Fernanda Rodrigues (técnica Le Cordon Bleu). Brownies feitos no dia, bolos autorais pintados como tela, tortas, croque monsieur e carta de chás na CLSW 301, Sudoeste, Brasília.">
+  <meta property="og:title" content="Pastry • Confeitaria &amp; Café (@pastrybrasilia)">
+  <meta property="og:description" content="A vida é doce! Os melhores brownies de Brasília feitos no dia, bolos artísticos sob encomenda e café com alma parisiense no Sudoeste.">
+  <meta property="og:image" content="assets/img/brownie-calda.jpg">
+  <meta name="theme-color" content="#23140D">
+  <link rel="icon" href="assets/img/logo-pastry.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="pre-inner">
+      <svg class="pastry-mark pre-mark" viewBox="0 0 120 120" role="img" aria-label="Emblema Pastry">
+        <circle cx="60" cy="60" r="58" fill="#B69176" />
+        <text x="60" y="69" text-anchor="middle" fill="#4D2414" font-family="Fraunces, Georgia, serif" font-size="27" font-weight="600" letter-spacing="-0.6">Pastry</text>
+      </svg>
+      <span class="pre-sub">Confeitaria &amp; Café · Sudoeste</span>
+      <div class="pre-bar"><span></span></div>
+    </div>
+  </div>
+
+  <div class="progress" id="progress"></div>
+
+  <!-- Top Utility Ribbon -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="open-status" id="openStatus">
+          <i class="status-dot" aria-hidden="true"></i>
+          <span id="openStatusText">Ter a Dom, 11h às 19h</span>
+        </span>
+        <span class="topbar-sep" aria-hidden="true">·</span>
+        <span class="topbar-addr">CLSW 301 Bl C Lj 74 · Sudoeste, Brasília</span>
+      </div>
+      <a href="#natal" class="topbar-cta">Catálogo de Natal 2026 &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Sticky Editorial Header -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand" aria-label="Pastry Confeitaria e Café - Início">
+        <svg class="pastry-mark" viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="60" r="58" fill="#B69176" />
+          <text x="60" y="69" text-anchor="middle" fill="#4D2414" font-family="Fraunces, Georgia, serif" font-size="27" font-weight="600" letter-spacing="-0.6">Pastry</text>
+        </svg>
+        <div class="brand-text">
+          <strong>Pastry</strong>
+          <small>Confeitaria &amp; Café</small>
+        </div>
+      </a>
+
+      <nav class="menu" aria-label="Navegação principal">
+        <a href="#sobre">A Casa</a>
+        <a href="#vitrine">Vitrine</a>
+        <a href="#encomendas">Bolos Sob Medida</a>
+        <a href="#natal">Natal 2026</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#visite">Visite-nos</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="bag-trigger" id="bagTrigger" aria-label="Abrir sacola de encomenda">
+          <span>Sacola</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+        <a href="#encomendas" class="btn btn-caramel btn-sm nav-cta-desktop">Encomendar</a>
+        <button type="button" class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="#sobre">A Casa</a>
+      <a href="#vitrine">Vitrine do Dia</a>
+      <a href="#encomendas">Bolos Sob Medida</a>
+      <a href="#tuto">Tutô de Corte</a>
+      <a href="#natal">Catálogo de Natal 2026</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#visite">Visite-nos no Sudoeste</a>
+      <a href="#encomendas" class="btn btn-caramel btn-block" style="margin-top:6px;">Montar Meu Bolo</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero" id="inicio">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="kicker">CLSW 301 · SUDOESTE · BRASÍLIA · COMANDADO POR MULHERES</span>
+          <h1>A vida é <em>doce</em> — assada à mão, todo santo dia.</h1>
+          <p class="hero-lead">
+            Sob o olhar de <strong>Fernanda Rodrigues</strong> (técnica <strong>Le Cordon Bleu Paris</strong>), a Pastry une brownies feitos em pequenas fornadas diárias, bolos autorais pintados como tela e uma cafeteria com alma parisiense no coração do Sudoeste.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#encomendas" class="btn btn-caramel">Montar Meu Bolo &rarr;</a>
+            <a href="#vitrine" class="btn btn-ghost-light">Explorar a Vitrine</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>4,5 &#9733;</strong>
+              <span>267+ avaliações no Google</span>
+            </div>
+            <div class="hero-stat">
+              <strong data-count="9168">9.168</strong>
+              <span>seguidores @pastrybrasilia</span>
+            </div>
+            <div class="hero-stat">
+              <strong data-count="903">903</strong>
+              <span>criações publicadas</span>
+            </div>
+          </div>
+
+          <div class="story-bar" aria-label="Destaques da Pastry">
+            <button type="button" class="story-pill" data-story="0">
+              <span class="sp-ring"><img src="assets/img/brownie-calda.jpg" alt="Vitrine do Dia"></span>
+              <small>Vitrine do Dia</small>
+            </button>
+            <button type="button" class="story-pill" data-story="1">
+              <span class="sp-ring"><img src="assets/img/bolo-athos-bulcao.jpg" alt="Bolos Arte"></span>
+              <small>Bolos Arte</small>
+            </button>
+            <button type="button" class="story-pill" data-story="2">
+              <span class="sp-ring"><img src="assets/img/bolo-camadas-choc.jpg" alt="Tutô de Corte"></span>
+              <small>Tutô de Corte</small>
+            </button>
+            <button type="button" class="story-pill" data-story="3">
+              <span class="sp-ring"><img src="assets/img/chocolate-quente.jpg" alt="Feedbacks"></span>
+              <small>Feedbacks</small>
+            </button>
+            <span class="story-tip">&larr; toque nos destaques</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-arch">
+            <img src="assets/img/brownie-calda.jpg" alt="Brownie belga da Pastry Brasília com calda quente de chocolate e raspas">
+            <figcaption class="hero-caption-plate">
+              <div>
+                <strong>Fornada de hoje</strong>
+                <span>Brownie Belga com Calda Quente</span>
+              </div>
+              <a href="#vitrine" class="btn btn-caramel btn-sm">Pedir</a>
+            </figcaption>
+          </figure>
+
+          <div class="hero-float hero-float-top" aria-hidden="true">
+            <img src="assets/img/cheesecake-frutas.jpg" alt="">
+          </div>
+          <div class="hero-float hero-float-bottom" aria-hidden="true">
+            <img src="assets/img/bolo-floral.jpg" alt="">
+          </div>
+
+          <div class="hero-seal" aria-hidden="true">
+            <svg viewBox="0 0 200 200">
+              <defs>
+                <path id="sealCircle" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0" />
+              </defs>
+              <text>
+                <textPath href="#sealCircle">• PASTRY • CONFEITARIA &amp; CAFÉ • SUDOESTE •</textPath>
+              </text>
+            </svg>
+            <span class="hero-seal-center">P</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee Ribbon -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Brownies Feitos no Dia</span><i>&#10022;</i>
+        <span>Bolos Como Tela de Arte</span><i>&#10022;</i>
+        <span>Técnica Le Cordon Bleu</span><i>&#10022;</i>
+        <span>Croque Monsieur</span><i>&#10022;</i>
+        <span>Carta de Chás Especiais</span><i>&#10022;</i>
+        <span>Café Especial</span><i>&#10022;</i>
+        <span>Pet Friendly</span><i>&#10022;</i>
+        <span>Sudoeste, Brasília</span><i>&#10022;</i>
+        <span>Brownies Feitos no Dia</span><i>&#10022;</i>
+        <span>Bolos Como Tela de Arte</span><i>&#10022;</i>
+        <span>Técnica Le Cordon Bleu</span><i>&#10022;</i>
+        <span>Croque Monsieur</span><i>&#10022;</i>
+        <span>Carta de Chás Especiais</span><i>&#10022;</i>
+        <span>Café Especial</span><i>&#10022;</i>
+        <span>Pet Friendly</span><i>&#10022;</i>
+        <span>Sudoeste, Brasília</span><i>&#10022;</i>
+      </div>
+    </div>
+
+    <!-- 2. A Chef & A Casa -->
+    <section class="section bg-cream" id="sobre">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="am-main">
+            <img src="assets/img/cordon-bleu.jpg" alt="Dólmã e avental Le Cordon Bleu Paris 1895 da Chef Fernanda Rodrigues">
+          </div>
+          <div class="am-float am-top">
+            <img src="assets/img/chocolate-quente.jpg" alt="Chocolate quente artesanal servido na varanda da Pastry">
+          </div>
+          <div class="am-float am-bottom">
+            <img src="assets/img/bolo-athos-bulcao.jpg" alt="Bolo artístico pintado à mão inspirado em Athos Bulcão">
+          </div>
+          <div class="am-badge">
+            <strong>Fernanda Rodrigues</strong>
+            <small>Le Cordon Bleu Paris · Fundadora &amp; Chef Confeiteira</small>
+          </div>
+        </div>
+
+        <div class="about-text reveal">
+          <span class="kicker">A Chef &amp; A Casa</span>
+          <h2>Técnica francesa, <em>afeto de Brasília</em> em cada fatia.</h2>
+          <p>
+            Na CLSW 301 do Sudoeste, a Pastry nasceu de um encontro raro: o rigor da confeitaria clássica francesa aprendida por <strong>Fernanda Rodrigues</strong> na escola <strong>Le Cordon Bleu Paris</strong> com o calor acolhedor de uma sala de estar brasiliense.
+          </p>
+          <p>
+            Cada brownie é assado em pequenas fornadas para ser apreciado no mesmo dia — casquinha delicada por fora, interior denso e úmido por dentro. Entre o sofá em capitonê, as mesas na varanda ao ar livre, livros e uma playlist envolvente, você encontra cafés selecionados, chás nacionais e importados e um espaço genuinamente <em>pet friendly</em>.
+          </p>
+
+          <ul class="pillars">
+            <li>
+              <span class="pillar-num">01</span>
+              <div>
+                <strong>Fornada do Dia</strong>
+                <small>Produção diária em lotes controlados — sem estoque parado, para servir tudo fresco na textura certa.</small>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">02</span>
+              <div>
+                <strong>Bolo Como Tela</strong>
+                <small>Cada encomenda ganha proporção, espatulado e pintura à mão pensados exclusivamente para a sua história.</small>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-num">03</span>
+              <div>
+                <strong>Refúgio Parisiense no Sudoeste</strong>
+                <small>Sofá confortável, varanda arborizada, carta especial de chás e portas abertas para você e seu pet.</small>
+              </div>
+            </li>
+          </ul>
+
+          <a href="#visite" class="btn btn-espresso">Conhecer o Espaço &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Vitrine do Dia -->
+    <section class="section bg-linen" id="vitrine">
+      <div class="container">
+        <div class="vitrine-top">
+          <div class="section-head">
+            <span class="kicker">Vitrine do Dia</span>
+            <h2>Sabores que saem <em>fresquinhos</em> hoje</h2>
+            <p>Explore nossa vitrine artesanal, amplie as fotos reais da casa e monte sua sacola para retirada na loja ou encomenda em Brasília.</p>
+          </div>
+          <a href="#encomendas" class="btn btn-outline-dark">Prefere um bolo sob medida?</a>
+        </div>
+
+        <div class="tabs" id="menuTabs" role="tablist" aria-label="Categorias da vitrine">
+          <button type="button" class="tab-btn active" data-cat="todos" role="tab" aria-selected="true">Todos (16)</button>
+          <button type="button" class="tab-btn" data-cat="brownies" role="tab">Brownies</button>
+          <button type="button" class="tab-btn" data-cat="bolos" role="tab">Bolos &amp; Tortas</button>
+          <button type="button" class="tab-btn" data-cat="cookies" role="tab">Cookies &amp; Doces</button>
+          <button type="button" class="tab-btn" data-cat="salgados" role="tab">Salgados</button>
+          <button type="button" class="tab-btn" data-cat="bebidas" role="tab">Cafés &amp; Bebidas</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Atelier de Bolos Sob Encomenda -->
+    <section class="section bg-espresso" id="encomendas">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="kicker">Atelier de Bolos Sob Encomenda</span>
+          <h2>Um pedido especial e o bolo se torna <em>uma tela</em></h2>
+          <p>Inspire-se nas criações autorais da Chef Fernanda Rodrigues e personalize massa, recheio e acabamento artístico para a sua celebração.</p>
+        </div>
+
+        <div class="couture-grid reveal">
+          <article class="couture-card">
+            <div class="couture-img" data-lightbox-img="assets/img/bolo-athos-bulcao.jpg" data-lightbox-cap="Bolo Athos Bulcão — Pintura artística à mão inspirada em Brasília">
+              <img src="assets/img/bolo-athos-bulcao.jpg" alt="Bolo Athos Bulcão pintado à mão pela Pastry Brasília">
+            </div>
+            <div class="couture-body">
+              <span class="couture-tag">Ícone de Brasília</span>
+              <h3>Bolo Athos Bulcão</h3>
+              <p>“Um pedido especial e o bolo se torna uma tela” — azulejos brasilienses pintados à mão com precisão sobre buttercream acetinado.</p>
+            </div>
+          </article>
+
+          <article class="couture-card">
+            <div class="couture-img" data-lightbox-img="assets/img/bolo-floral.jpg" data-lightbox-cap="Bolo Floral Vintage — Rosas bordô espatuladas uma a uma">
+              <img src="assets/img/bolo-floral.jpg" alt="Bolo Floral Vintage com rosas bordô em buttercream">
+            </div>
+            <div class="couture-body">
+              <span class="couture-tag">Romantismo Clássico</span>
+              <h3>Bolo Floral Vintage</h3>
+              <p>Rosas e folhagens delicadas espatuladas uma a uma em buttercream leve, para aniversários intimistas, noivados e comemorações afetivas.</p>
+            </div>
+          </article>
+
+          <article class="couture-card">
+            <div class="couture-img" data-lightbox-img="assets/img/bolo-espiral-rosa.jpg" data-lightbox-cap="Bolo Espiral Rosé — Acabamento escultural aveludado">
+              <img src="assets/img/bolo-espiral-rosa.jpg" alt="Bolo Espiral Rosé com acabamento escultural">
+            </div>
+            <div class="couture-body">
+              <span class="couture-tag">Design Escultural</span>
+              <h3>Bolo Espiral Rosé</h3>
+              <p>Volumetria contemporânea em espiral rosé e recheios artesanais equilibrados que cortam com perfeição e encantam na mesa.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive Cake Builder -->
+        <div class="builder-wrap reveal" id="cakeBuilder">
+          <form class="builder-form" id="cakeBuilderForm">
+            <h3>Monte Seu Bolo Sob Medida</h3>
+            <p class="builder-sub">Selecione cada detalhe abaixo e gere sua solicitação pronta para enviar à nossa equipe.</p>
+
+            <label class="field-label">1. Tamanho &amp; Rendimento</label>
+            <div class="choice-grid" id="sizeChips">
+              <button type="button" class="choice-chip" data-size="Mini 12cm" data-slices="10 fatias" data-height="10 cm">
+                <strong>Mini · 12 cm</strong>
+                <small>Aprox. 10 fatias · Celebração a dois</small>
+              </button>
+              <button type="button" class="choice-chip active" data-size="P 15cm" data-slices="18 fatias" data-height="12 cm">
+                <strong>P · 15 cm</strong>
+                <small>Aprox. 18 fatias · Reunião em casa</small>
+              </button>
+              <button type="button" class="choice-chip" data-size="M 20cm" data-slices="30 fatias" data-height="13 cm">
+                <strong>M · 20 cm</strong>
+                <small>Aprox. 30 fatias · Festa completa</small>
+              </button>
+              <button type="button" class="choice-chip" data-size="G 25cm" data-slices="45 fatias" data-height="14 cm">
+                <strong>G · 25 cm</strong>
+                <small>Aprox. 45 fatias · Grandes encontros</small>
+              </button>
+            </div>
+
+            <label class="field-label">2. Massa Artesanal</label>
+            <div class="choice-pills" id="doughChips">
+              <button type="button" class="pill-opt active" data-val="Cacau Belga 50%">Cacau Belga 50%</button>
+              <button type="button" class="pill-opt" data-val="Baunilha de Fava">Baunilha de Fava</button>
+              <button type="button" class="pill-opt" data-val="Limão Siciliano">Limão Siciliano</button>
+              <button type="button" class="pill-opt" data-val="Red Velvet">Red Velvet</button>
+            </div>
+
+            <label class="field-label">3. Recheio da Casa</label>
+            <div class="choice-pills" id="fillingChips">
+              <button type="button" class="pill-opt active" data-val="Frutas Vermelhas & Creme">Frutas Vermelhas &amp; Creme</button>
+              <button type="button" class="pill-opt" data-val="Brigadeiro Belga">Brigadeiro Belga</button>
+              <button type="button" class="pill-opt" data-val="Mousse de Limão">Mousse de Limão</button>
+              <button type="button" class="pill-opt" data-val="Doce de Leite & Nozes">Doce de Leite &amp; Nozes</button>
+              <button type="button" class="pill-opt" data-val="Ninho com Avelã">Ninho com Avelã</button>
+            </div>
+
+            <label class="field-label">4. Acabamento Artístico</label>
+            <div class="choice-pills" id="finishChips">
+              <button type="button" class="pill-opt active" data-val="Floral Vintage">Floral Vintage</button>
+              <button type="button" class="pill-opt" data-val="Pintado à Mão / Tela">Pintado à Mão / Tela</button>
+              <button type="button" class="pill-opt" data-val="Espiral Rosé">Espiral Rosé</button>
+              <button type="button" class="pill-opt" data-val="Chocolatudo c/ Ganache">Chocolatudo c/ Ganache</button>
+            </div>
+
+            <div class="input-row">
+              <div>
+                <label class="field-label" for="cakeName">Seu Nome</label>
+                <input type="text" id="cakeName" class="form-control" placeholder="Como podemos te chamar?" required>
+              </div>
+              <div>
+                <label class="field-label" for="cakeDate">Data do Evento</label>
+                <input type="date" id="cakeDate" class="form-control">
+              </div>
+            </div>
+
+            <label class="field-label" for="cakeNotes">Tema, Paleta ou Observações</label>
+            <textarea id="cakeNotes" class="form-control" placeholder="Ex.: tons terracota e branco, flores naturais, frase no topo ou restrições alimentares..."></textarea>
+
+            <button type="submit" class="btn btn-espresso btn-block" style="margin-top:20px;">
+              Gerar Solicitação de Encomenda &rarr;
+            </button>
+          </form>
+
+          <aside class="builder-summary" aria-label="Resumo da encomenda">
+            <div class="summary-head">
+              <h4>Resumo da Encomenda</h4>
+              <span class="summary-tag">Sob medida</span>
+            </div>
+            <ul class="summary-list">
+              <li><span>Tamanho</span><strong id="sumSize">P 15cm</strong></li>
+              <li><span>Rendimento estimado</span><strong id="sumSlices">18 fatias</strong></li>
+              <li><span>Massa</span><strong id="sumDough">Cacau Belga 50%</strong></li>
+              <li><span>Recheio</span><strong id="sumFilling">Frutas Vermelhas &amp; Creme</strong></li>
+              <li><span>Acabamento</span><strong id="sumFinish">Floral Vintage</strong></li>
+              <li><span>Data prevista</span><strong id="sumDate">A definir</strong></li>
+              <li><span>Antecedência sugerida</span><strong id="sumNotice">Mínimo 72h</strong></li>
+            </ul>
+            <div class="summary-note-box">
+              <strong>Harmonização da Chef</strong>
+              <p id="sumPairing">Cacau 50% com frutas vermelhas equilibra intensidade e acidez — ideal para o acabamento floral vintage em buttercream leve.</p>
+            </div>
+            <p style="font-size:0.8rem; color: rgba(250,245,238,0.68); line-height:1.55;">
+              Confirmamos disponibilidade da agenda, detalhes da arte e valores diretamente pelo canal da loja.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Tutô da Chef · Guia Interativo de Corte de Bolo -->
+    <section class="section bg-cream" id="tuto">
+      <div class="container tuto-grid">
+        <div class="tuto-diagram-card reveal">
+          <div class="tuto-switch" role="tablist" aria-label="Comparativo de corte">
+            <button type="button" class="tuto-tab" id="tutoTraditionalBtn" role="tab" aria-selected="false">Corte Tradicional em Triângulos</button>
+            <button type="button" class="tuto-tab active" id="tutoPastryBtn" role="tab" aria-selected="true">Método da Chef Pastry</button>
+          </div>
+
+          <div class="cake-svg-wrap" id="tutoDiagram">
+            <!-- Rendered and updated crisply via JS / inline SVG -->
+            <svg class="cake-svg" viewBox="0 0 280 280" role="img" aria-label="Diagrama superior de corte de bolo">
+              <defs>
+                <radialGradient id="cakeGrad" cx="45%" cy="40%" r="60%">
+                  <stop offset="0%" stop-color="#FAF5EE" />
+                  <stop offset="75%" stop-color="#EBDDCD" />
+                  <stop offset="100%" stop-color="#D9C1A9" />
+                </radialGradient>
+              </defs>
+              <circle cx="140" cy="140" r="122" fill="#E3CEB9" stroke="#B69176" stroke-width="2" />
+              <circle cx="140" cy="140" r="110" fill="url(#cakeGrad)" stroke="#4D2414" stroke-width="2" />
+              <g id="tutoLines"></g>
+            </svg>
+          </div>
+
+          <div class="tuto-yield">
+            <strong id="tutoYieldNum">24 fatias</strong>
+            <span id="tutoYieldText">Corte em tiras paralelas e cubos altos: até 2&times; mais fatias íntegras, sem desmoronar recheios cremosos.</span>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <span class="kicker">Tutô da Chef · Corte de Bolo</span>
+          <h2>Como cortar um bolo alto e dobrar o <em>rendimento</em></h2>
+          <p style="color:var(--muted); font-size:1.03rem; line-height:1.72;">
+            Inspirado no destaque mais salvo do nosso Instagram: bolos artísticos têm camadas generosas de recheio. Cortá-los em fatias triangulares grandes faz a ponta tombar e desperdiça porções. Com o corte paralelo da Chef Fernanda, cada convidado recebe uma fatia estruturada e linda no prato.
+          </p>
+
+          <ul class="tuto-tips">
+            <li>
+              <span class="tuto-step">1</span>
+              <div>
+                <strong>Faca lisa e aquecida em água morna</strong>
+                <p>Use uma faca longa sem serra, mergulhada em água morna e seca com pano limpo — ela desliza pelo buttercream e pela ganache sem arrastar farelos.</p>
+              </div>
+            </li>
+            <li>
+              <span class="tuto-step">2</span>
+              <div>
+                <strong>Limpe a lâmina a cada corte</strong>
+                <p>Retire o excesso de recheio entre uma fatia e outra para manter as camadas nítidas e o visual digno de vitrine em todo o prato.</p>
+              </div>
+            </li>
+            <li>
+              <span class="tuto-step">3</span>
+              <div>
+                <strong>20 minutos fora da geladeira antes de servir</strong>
+                <p>Retirar o bolo um pouco antes permite que o buttercream e a massa atinjam a maciez perfeita na boca — na altura da primeira garfada.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Destaque Sazonal · Catálogo de Natal 2026 -->
+    <section class="section natal-section" id="natal">
+      <div class="container natal-grid">
+        <div class="natal-poster reveal">
+          <img src="assets/img/catalogo-natal.jpg" alt="Catálogo de Natal 2026 da Pastry Brasília">
+        </div>
+
+        <div class="reveal">
+          <span class="kicker">Edição Sazonal · Dezembro</span>
+          <h2>Catálogo de <em>Natal 2026</em> &amp; Edições Especiais</h2>
+          <p style="color: rgba(250, 245, 238, 0.82); font-size:1.03rem; line-height:1.72;">
+            Todo fim de ano, nossa cozinha prepara uma coleção afetiva para presentear com elegância e transformar a mesa da ceia em Brasília — incluindo nosso disputado brownie especial de dezembro com <strong>Kinder Bueno</strong>.
+          </p>
+
+          <ul class="natal-list">
+            <li>
+              <strong>Caixas Presenteáveis de Brownies</strong>
+              <span>Seleção diária dos sabores da casa com acabamento natalino pronto para encantar clientes, amigos e família.</span>
+            </li>
+            <li>
+              <strong>Bolos &amp; Tortas para a Ceia</strong>
+              <span>Cheesecake de frutas vermelhas, tortas intensas de chocolate belga e bolos festivos sob encomenda antecipada.</span>
+            </li>
+            <li>
+              <strong>Lembranças Corporativas em Brasília</strong>
+              <span>Lotes personalizados sob consulta para fechar o ano das empresas do Distrito Federal com sabor inesquecível.</span>
+            </li>
+          </ul>
+
+          <div style="display:flex; flex-wrap:wrap; gap:14px;">
+            <button type="button" class="btn btn-caramel" id="natalCta">Solicitar Catálogo de Natal 2026 &rarr;</button>
+            <a href="#vitrine" class="btn btn-ghost-light">Ver Brownie de Dezembro</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Galeria Editorial Filtrável -->
+    <section class="section bg-linen" id="galeria">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="kicker">Galeria Real @pastrybrasilia</span>
+          <h2>Nossas criações <em>de perto</em></h2>
+          <p>Clique em qualquer foto para ampliar e navegar pelos detalhes reais de vitrine, bolos artísticos e cafeteria.</p>
+        </div>
+
+        <div class="filters reveal" id="galleryFilters">
+          <button type="button" class="filter-btn active" data-filter="all">Todas (20)</button>
+          <button type="button" class="filter-btn" data-filter="brownies">Brownies</button>
+          <button type="button" class="filter-btn" data-filter="bolos">Bolos Arte</button>
+          <button type="button" class="filter-btn" data-filter="tortas">Tortas &amp; Doces</button>
+          <button type="button" class="filter-btn" data-filter="cafe">Café &amp; Salgados</button>
+        </div>
+
+        <div class="masonry" id="masonry"></div>
+      </div>
+    </section>
+
+    <!-- 8. Avaliações Reais & Comunidade -->
+    <section class="section bg-espresso" id="avaliacoes">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="kicker">4,5 &#9733; no Google · Melhores Confeitarias do Sudoeste</span>
+          <h2>Quem prova na CLSW 301 <em>recomenda</em></h2>
+          <p>Relatos reais de clientes que transformaram a Pastry em parada obrigatória no Sudoeste.</p>
+        </div>
+
+        <div class="reviews-layout">
+          <div class="reveal">
+            <div class="t-slider">
+              <div class="t-track" id="tTrack">
+                <figure class="t-card">
+                  <div class="t-stars" aria-label="5 de 5 estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                  <blockquote>“O melhor brownie de Brasília! Os brownies são feitos em uma quantidade para ser consumida no dia da produção, por isso estão sempre fresquinhos e saborosos. A atmosfera tem uma pegada parisiense e a dona é sempre muito atenciosa.”</blockquote>
+                  <figcaption>
+                    <strong>Anaterra</strong>
+                    <small>Avaliação 5&#9733; no Google · Brownie de cereja, meio amargo e chás</small>
+                  </figcaption>
+                </figure>
+
+                <figure class="t-card">
+                  <div class="t-stars" aria-label="5 de 5 estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                  <blockquote>“O local é uma gracinha, tudo parece ser muito bem feito. Comi o melhor bolo da minha vida com cobertura de limão e frutas vermelhas, e uma torta mousse de limão — a melhor que já comi até agora no Sudoeste.”</blockquote>
+                  <figcaption>
+                    <strong>Fátima</strong>
+                    <small>Avaliação 5&#9733; no Google · Torta mousse de limão &amp; frutas vermelhas</small>
+                  </figcaption>
+                </figure>
+
+                <figure class="t-card">
+                  <div class="t-stars" aria-label="5 de 5 estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                  <blockquote>“O espaço é pequeno e encantador. Você precisa vivenciar isso, é delicioso! Já estou querendo voltar lá. Super recomendo! Lembra um café com meus amigos no horário do almoço.”</blockquote>
+                  <figcaption>
+                    <strong>Thatyana</strong>
+                    <small>Avaliação 5&#9733; no Google · Experiência no café do Sudoeste</small>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="t-nav">
+              <div class="t-arrows">
+                <button type="button" id="tPrev" aria-label="Avaliação anterior">&larr;</button>
+                <button type="button" id="tNext" aria-label="Próxima avaliação">&rarr;</button>
+              </div>
+              <div class="t-dots" id="tDots" aria-label="Selecionar avaliação"></div>
+            </div>
+          </div>
+
+          <aside class="insta-card reveal">
+            <div class="insta-head">
+              <div class="insta-profile">
+                <img src="assets/img/logo-pastry.png" alt="Logo @pastrybrasilia">
+                <div>
+                  <strong>@pastrybrasilia</strong>
+                  <small>903 posts · 9.168 seguidores</small>
+                </div>
+              </div>
+              <a href="https://www.instagram.com/pastrybrasilia/" target="_blank" rel="noopener" class="btn btn-espresso btn-sm">Seguir</a>
+            </div>
+            <div class="insta-grid">
+              <a href="https://www.instagram.com/pastrybrasilia/" target="_blank" rel="noopener"><img src="assets/img/brownie-calda.jpg" alt="Brownie belga"></a>
+              <a href="https://www.instagram.com/pastrybrasilia/" target="_blank" rel="noopener"><img src="assets/img/bolo-floral.jpg" alt="Bolo floral"></a>
+              <a href="https://www.instagram.com/pastrybrasilia/" target="_blank" rel="noopener"><img src="assets/img/cheesecake-frutas.jpg" alt="Cheesecake de frutas vermelhas"></a>
+              <a href="https://www.instagram.com/pastrybrasilia/" target="_blank" rel="noopener"><img src="assets/img/croque-monsieur.jpg" alt="Croque Monsieur"></a>
+              <a href="https://www.instagram.com/pastrybrasilia/" target="_blank" rel="noopener"><img src="assets/img/chocolate-quente.jpg" alt="Chocolate quente"></a>
+              <a href="https://www.instagram.com/pastrybrasilia/" target="_blank" rel="noopener"><img src="assets/img/cookie-recheado.jpg" alt="Cookie recheado"></a>
+            </div>
+            <p style="font-size:0.84rem; color:var(--muted); line-height:1.55;">
+              Acompanhe as fornadas do dia, sabores sazonais de brownie e pedidos especiais direto no nosso Instagram e Threads.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Visite a Pastry no Sudoeste -->
+    <section class="section bg-cream" id="visite">
+      <div class="container visit-grid">
+        <div class="reveal">
+          <span class="kicker">Visite-nos em Brasília</span>
+          <h2>Um refúgio parisiense na <em>CLSW 301</em></h2>
+          <p style="color:var(--muted); font-size:1rem; line-height:1.7;">
+            Sente-se no sofá aconchegante ou nas mesinhas da varanda ao ar livre, escolha um livro e peça um café coado, chocolate quente ou chá importado para acompanhar nossos brownies fresquinhos.
+          </p>
+
+          <ul class="visit-details">
+            <li>
+              <small>Endereço</small>
+              <strong>CLSW 301, Bloco C, Loja 74 — Setor Sudoeste, Brasília - DF · CEP 70673-603</strong>
+            </li>
+            <li>
+              <small>Horário de Funcionamento</small>
+              <strong>Terça a Domingo · 11h às 19h</strong> <span style="color:var(--muted); font-size:0.9rem;">(Fechado às segundas)</span>
+            </li>
+            <li>
+              <small>Telefone</small>
+              <a href="tel:+556132095233">(61) 3209-5233</a>
+            </li>
+            <li>
+              <small>Instagram &amp; Threads</small>
+              <a href="https://www.instagram.com/pastrybrasilia/" target="_blank" rel="noopener">@pastrybrasilia</a>
+            </li>
+          </ul>
+
+          <div class="tag-row">
+            <span class="exp-tag">Pet Friendly</span>
+            <span class="exp-tag">Varanda ao Ar Livre</span>
+            <span class="exp-tag">Carta de Chás</span>
+            <span class="exp-tag">Comandado por Mulheres</span>
+          </div>
+
+          <div class="visit-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Pastry+CLSW+301+Bloco+C+Loja+74+Sudoeste+Brasilia+DF" target="_blank" rel="noopener" class="btn btn-espresso">Como Chegar no Google Maps &rarr;</a>
+            <a href="https://www.instagram.com/pastrybrasilia/" target="_blank" rel="noopener" class="btn btn-outline-dark">Enviar DM no Instagram</a>
+          </div>
+        </div>
+
+        <div class="visit-media reveal">
+          <div class="map-frame">
+            <iframe title="Mapa da Pastry Brasília na CLSW 301 Bloco C Loja 74, Sudoeste" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pastry+CLSW+301+Bloco+C+Loja+74+Sudoeste+Brasilia+DF&output=embed"></iframe>
+          </div>
+
+          <div class="veranda-vignette">
+            <img src="assets/img/espresso-laranja.jpg" alt="Varanda ensolarada da Pastry no Sudoeste com espresso e bolo">
+            <div>
+              <strong>Varanda ensolarada &amp; sofá acolhedor</strong>
+              <p>Seu pet é sempre bem-vindo nas mesas da varanda. Passe para uma pausa doce, um Croque Monsieur no almoço ou café especial da tarde.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. FAQ -->
+    <section class="section bg-linen" id="faq">
+      <div class="container faq-grid">
+        <div class="reveal">
+          <span class="kicker">Dúvidas Frequentes</span>
+          <h2>Tudo para planejar seu <em>pedido</em></h2>
+          <p style="color:var(--muted); margin:16px 0 26px; font-size:1rem;">
+            Não encontrou sua dúvida? Monte sua sacola ou chame nossa equipe pelo WhatsApp ou DM — respondemos com todo carinho.
+          </p>
+          <a href="#encomendas" class="btn btn-espresso">Configurar Encomenda &rarr;</a>
+        </div>
+
+        <div class="faq-list reveal">
+          <details open>
+            <summary>Com quanto tempo de antecedência devo encomendar um bolo artístico?</summary>
+            <p>Recomendamos solicitar seu bolo personalizado com pelo menos 72 horas de antecedência — e para datas disputadas ou pinturas exclusivas como o Bolo Athos Bulcão, o ideal é reservar de 5 a 7 dias antes.</p>
+          </details>
+          <details>
+            <summary>Os brownies são realmente assados todos os dias?</summary>
+            <p>Sim! Nossos brownies são preparados em pequenas fornadas diárias pensadas para consumo no próprio dia, garantindo a casquinha fina e o miolo úmido com chocolate nobre que virou marca registrada em Brasília.</p>
+          </details>
+          <details>
+            <summary>Vocês servem opções salgadas, cafés especiais e chás na loja?</summary>
+            <p>Sim! Além da vitrine de doces, servimos Croque Monsieur, quiches gratinadas com salada fresca, cafés especiais (coados Orfeu, espresso e versões geladas), chocolate quente e uma prateleira variada de chás nacionais e importados.</p>
+          </details>
+          <details>
+            <summary>A loja é pet friendly?</summary>
+            <p>Sim! A Pastry é pet friendly e conta com mesas agradáveis na varanda da CLSW 301 para você aproveitar sua pausa doce acompanhada do seu bichinho.</p>
+          </details>
+          <details>
+            <summary>Como funciona o Catálogo de Natal 2026 e pedidos corporativos?</summary>
+            <p>Você pode solicitar o Catálogo de Natal 2026 diretamente pelo botão na seção sazonal ou montar sua seleção de brownies na sacola para receber a confirmação de prazos, formatos de caixa e entregas em Brasília.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Atmospheric CTA -->
+    <section class="final-cta">
+      <img src="assets/img/torta-choc-sofa.jpg" alt="" class="final-cta-bg" aria-hidden="true">
+      <div class="final-cta-scrim" aria-hidden="true"></div>
+      <div class="container final-cta-inner reveal">
+        <span class="final-script">A vida é doce</span>
+        <h2>Venha adoçar a sua <em>tarde</em> no Sudoeste.</h2>
+        <p>Seja para um brownie quente na varanda da CLSW 301 ou um bolo exclusivo pintado à mão para a sua celebração, esperamos por você de terça a domingo.</p>
+        <div class="final-actions">
+          <a href="#encomendas" class="btn btn-caramel">Montar Meu Bolo &rarr;</a>
+          <a href="#vitrine" class="btn btn-ghost-light">Escolher da Vitrine</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="footer" id="contato">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="f-brand">
+            <svg class="pastry-mark" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="58" fill="#B69176" />
+              <text x="60" y="69" text-anchor="middle" fill="#4D2414" font-family="Fraunces, Georgia, serif" font-size="27" font-weight="600" letter-spacing="-0.6">Pastry</text>
+            </svg>
+            <div>
+              <strong>Pastry</strong>
+              <small>Confeitaria &amp; Café</small>
+            </div>
+          </div>
+          <p style="font-size:0.9rem; line-height:1.65; max-width:34ch;">
+            A vida é doce! Brownies feitos no dia, bolos autorais sob medida e cafeteria parisiense comandada por mulheres em Brasília.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Explorar</h5>
+          <div class="footer-links">
+            <a href="#sobre">A Chef &amp; A Casa</a>
+            <a href="#vitrine">Vitrine do Dia</a>
+            <a href="#encomendas">Bolos Sob Medida</a>
+            <a href="#tuto">Tutô de Corte</a>
+            <a href="#natal">Natal 2026</a>
+            <a href="#galeria">Galeria</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Contato &amp; Redes</h5>
+          <div class="footer-links">
+            <a href="tel:+556132095233">Telefone · (61) 3209-5233</a>
+            <a href="https://www.instagram.com/pastrybrasilia/" target="_blank" rel="noopener">Instagram · @pastrybrasilia</a>
+            <a href="https://www.threads.net/@pastrybrasilia" target="_blank" rel="noopener">Threads · @pastrybrasilia</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Pastry+CLSW+301+Bloco+C+Loja+74+Sudoeste+Brasilia+DF" target="_blank" rel="noopener">Google Maps · Sudoeste</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Onde Estamos</h5>
+          <p style="font-size:0.88rem; line-height:1.6;">
+            CLSW 301, Bloco C, Loja 74<br>
+            Setor Sudoeste, Brasília - DF<br>
+            CEP 70673-603<br><br>
+            <strong style="color:var(--caramel-light);">Terça a Domingo · 11h às 19h</strong><br>
+            Pet Friendly · Varanda
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Pastry • Confeitaria &amp; Café · Brasília - DF</span>
+        <span>Site demonstrativo exclusivo criado para Pastry • Confeitaria &amp; Café</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <button type="button" class="to-top" id="toTop" aria-label="Voltar ao topo">&uarr;</button>
+
+  <!-- Sacola Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="bagBackdrop" aria-hidden="true"></div>
+  <aside class="bag-drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-labelledby="bagTitle" aria-hidden="true">
+    <div class="bag-head">
+      <h3 id="bagTitle">Sua Sacola</h3>
+      <button type="button" class="icon-close" id="bagClose" aria-label="Fechar sacola">&times;</button>
+    </div>
+
+    <div class="bag-items" id="bagItems"></div>
+
+    <div class="bag-foot">
+      <div>
+        <span style="display:block; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--cocoa); margin-bottom:7px;">Como prefere receber?</span>
+        <div class="delivery-toggle">
+          <button type="button" class="delivery-opt active" id="bagDeliveryPickup" data-mode="Retirar na CLSW 301 (Sudoeste)">Retirar na Loja</button>
+          <button type="button" class="delivery-opt" id="bagDeliveryBsb" data-mode="Entrega em Brasília (a combinar)">Entrega em Brasília</button>
+        </div>
+      </div>
+
+      <div>
+        <label for="bagNotes" style="display:block; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--cocoa); margin-bottom:5px;">Observações</label>
+        <input type="text" id="bagNotes" class="form-control" placeholder="Ex.: embalagem para presente, horário de retirada...">
+      </div>
+
+      <button type="button" class="btn btn-espresso btn-block" id="bagSubmit">Finalizar Pedido &rarr;</button>
+    </div>
+  </aside>
+
+  <!-- Story Modal -->
+  <div class="modal-overlay" id="storyModal" role="dialog" aria-modal="true" aria-label="Destaques Pastry" aria-hidden="true">
+    <div class="sm-card">
+      <div class="sm-bars" id="smBars"></div>
+      <div class="sm-top">
+        <div class="sm-author">
+          <img src="assets/img/logo-pastry.png" alt="">
+          <div>
+            <strong id="smTitle">Vitrine do Dia</strong>
+            <small>@pastrybrasilia</small>
+          </div>
+        </div>
+        <button type="button" class="sm-close" id="smClose" aria-label="Fechar destaque">&times;</button>
+      </div>
+      <img id="smImg" src="assets/img/brownie-calda.jpg" alt="">
+      <div class="sm-foot">
+        <p id="smCap"></p>
+        <a href="#vitrine" id="smCta" class="btn btn-caramel btn-sm">Ver na Vitrine &rarr;</a>
+      </div>
+      <button type="button" class="sm-zone sm-prev" id="smPrev" aria-label="Destaque anterior"></button>
+      <button type="button" class="sm-zone sm-next" id="smNext" aria-label="Próximo destaque"></button>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-overlay" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada" aria-hidden="true">
+    <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Fechar ampliação">&times;</button>
+    <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Foto anterior">&lsaquo;</button>
+    <figure class="lightbox-figure">
+      <img id="lbImg" src="" alt="">
+      <figcaption>
+        <span id="lbCap"></span>
+        <span class="lb-counter" id="lbCounter"></span>
+      </figcaption>
+    </figure>
+    <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Próxima foto">&rsaquo;</button>
+  </div>
+
+  <!-- Order Handoff Modal -->
+  <div class="modal-overlay" id="handoffModal" role="dialog" aria-modal="true" aria-labelledby="handoffTitle" aria-hidden="true">
+    <div class="handoff-card">
+      <div class="handoff-head">
+        <div>
+          <h3 id="handoffTitle">Enviar Solicitação para a Pastry</h3>
+          <p id="handoffDesc">Sua mensagem já está formatada. Escolha como prefere enviar para nossa equipe:</p>
+        </div>
+        <button type="button" class="icon-close" id="handoffClose" aria-label="Fechar janela">&times;</button>
+      </div>
+
+      <textarea class="handoff-preview" id="handoffText" aria-label="Texto pronto da solicitação" readonly></textarea>
+
+      <div class="handoff-actions">
+        <a href="https://wa.me/" target="_blank" rel="noopener" class="btn btn-caramel btn-block" id="handoffWaBtn">
+          Abrir no WhatsApp &rarr;
+        </a>
+        <div class="handoff-secondary">
+          <button type="button" class="btn btn-espresso btn-sm" id="handoffCopyIgBtn">
+            Copiar texto p/ DM (@pastrybrasilia)
+          </button>
+          <a href="tel:+556132095233" class="btn btn-outline-dark btn-sm" id="handoffCallBtn">
+            Ligar (61) 3209-5233
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
